@@ -8,7 +8,7 @@ const NAV_LINKS = [
   { label: 'Rooms', href: '/rooms' },
   { label: 'Dine', href: '/dine' },
   { label: 'Activities', href: '/activities' },
-  { label: 'Weddings & Corporate', href: '/weddings' },
+  { label: 'Weddings & Events', href: '/events' },
   { label: 'About', href: '/about' },
   { label: 'Gallery', href: '/gallery' },
 ]

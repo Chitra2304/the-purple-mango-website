@@ -129,19 +129,19 @@ export default function RoomCategoryCard({
                 {room.priceNote}
               </span>
             </div>
-            <h2
+            <h3
               id={`room-title-${room.id}`}
               className="font-playfair text-2xl sm:text-3xl lg:text-[2rem] font-normal text-purple-heading leading-snug tracking-tight"
             >
               {room.name}
-            </h2>
+            </h3>
             <p className="font-montserrat text-xs sm:text-[13px] text-purple-muted font-medium">
               {room.subtitle}
             </p>
           </div>
 
           {/* Description */}
-          <p className="font-montserrat text-xs sm:text-[14.5px] lg:text-[15px] leading-[1.75] sm:leading-[1.8] font-normal text-text-body">
+          <p className="font-montserrat text-sm sm:text-[14.5px] lg:text-[15px] leading-[1.75] sm:leading-[1.8] font-normal text-text-body">
             {room.description}
           </p>
 
@@ -200,7 +200,7 @@ export default function RoomCategoryCard({
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 font-montserrat font-semibold text-xs sm:text-[13px] tracking-[0.08em] uppercase bg-green-700 hover:bg-green-800 text-white px-5 sm:px-6 py-3.5 rounded-xl shadow-btn hover:shadow-md transition-all duration-300 text-center select-none w-full sm:w-auto"
+              className="inline-flex items-center justify-center gap-2 font-montserrat font-semibold text-xs sm:text-[13px] tracking-[0.08em] uppercase bg-gold hover:bg-gold-hover text-gold-dark px-5 sm:px-6 py-3.5 rounded-xl shadow-btn hover:shadow-md transition-all duration-300 text-center select-none w-full sm:w-auto"
               aria-label={`Enquire about ${room.name} on WhatsApp`}
             >
               <svg
@@ -219,7 +219,7 @@ export default function RoomCategoryCard({
 
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center font-montserrat font-medium sm:font-semibold text-xs sm:text-[13px] tracking-[0.08em] uppercase border border-purple-heading/80 hover:border-purple-heading text-purple-heading px-5 sm:px-6 py-3.5 rounded-xl hover:bg-purple-heading hover:text-white transition-all duration-300 text-center select-none w-full sm:w-auto"
+              className="inline-flex items-center justify-center font-montserrat font-semibold text-xs sm:text-[13px] tracking-[0.08em] uppercase border border-purple-heading/80 hover:border-purple-heading text-purple-heading px-5 sm:px-6 py-3.5 rounded-xl hover:bg-purple-heading hover:text-white transition-all duration-300 text-center select-none w-full sm:w-auto"
             >
               Book / Enquire Online
             </Link>

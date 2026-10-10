@@ -224,7 +224,7 @@ const WHY_STAY_REASONS = [
   {
     title: 'Celebration & Corporate Facilities',
     description:
-      'Sprawling banquet lawns and dedicated hospitality support accommodating 500+ guests for sacred wedding rituals, milestones, and corporate retreats.',
+      'Sprawling banquet lawns and dedicated hospitality support for sacred wedding rituals, milestone family gatherings, and corporate retreats.',
     badge: 'Bespoke Events',
   },
   {
@@ -359,7 +359,7 @@ export default function RoomsPage() {
             >
               Tailored Room Categories
             </h2>
-            <p className="font-montserrat text-xs sm:text-[14.5px] lg:text-[15.5px] leading-[1.75] sm:leading-[1.8] font-normal text-text-body">
+            <p className="font-montserrat text-sm sm:text-[14.5px] lg:text-[15.5px] leading-[1.75] sm:leading-[1.8] font-normal text-text-body">
               Every room is crafted to evoke calm, understated luxury, and an
               intimate relationship with the hill landscape.
             </p>
@@ -509,13 +509,19 @@ export default function RoomsPage() {
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3 w-full sm:w-auto flex-shrink-0">
               <Link
                 href="/dine"
-                className="inline-flex items-center justify-center font-montserrat font-semibold text-xs tracking-wider uppercase bg-gold hover:bg-gold-hover text-gold-dark px-6 py-3 rounded-xl transition-all duration-300 w-full sm:w-auto text-center"
+                className="inline-flex items-center justify-center font-montserrat font-semibold text-xs tracking-wider uppercase bg-gold hover:bg-gold-hover text-gold-dark px-5 py-3 rounded-xl transition-all duration-300 w-full sm:w-auto text-center"
               >
                 Explore Dining
               </Link>
               <Link
+                href="/events"
+                className="inline-flex items-center justify-center font-montserrat font-medium text-xs tracking-wider uppercase border border-white/40 hover:border-white text-white px-5 py-3 rounded-xl transition-all duration-300 w-full sm:w-auto text-center"
+              >
+                Weddings &amp; Events
+              </Link>
+              <Link
                 href="/activities"
-                className="inline-flex items-center justify-center font-montserrat font-medium text-xs tracking-wider uppercase border border-white/40 hover:border-white text-white px-6 py-3 rounded-xl transition-all duration-300 w-full sm:w-auto text-center"
+                className="inline-flex items-center justify-center font-montserrat font-medium text-xs tracking-wider uppercase border border-white/40 hover:border-white text-white px-5 py-3 rounded-xl transition-all duration-300 w-full sm:w-auto text-center"
               >
                 Activities
               </Link>
@@ -541,7 +547,7 @@ export default function RoomsPage() {
             >
               Frequently Asked Questions
             </h2>
-            <p className="font-montserrat text-xs sm:text-[14.5px] lg:text-[15.5px] leading-[1.75] sm:leading-[1.8] font-normal text-text-body">
+            <p className="font-montserrat text-sm sm:text-[14.5px] lg:text-[15.5px] leading-[1.75] sm:leading-[1.8] font-normal text-text-body">
               Clear answers regarding resort policies, vegetarian standards,
               timings, and reservations.
             </p>
@@ -568,7 +574,7 @@ export default function RoomsPage() {
           <h2 className="font-playfair text-3xl sm:text-4xl lg:text-[2.85rem] font-normal text-white leading-[1.14] sm:leading-[1.15] tracking-tight">
             Plan Your Stay
           </h2>
-          <p className="font-montserrat text-white/80 text-xs sm:text-[14.5px] lg:text-[15.5px] leading-[1.75] sm:leading-[1.8] font-normal max-w-2xl px-2">
+          <p className="font-montserrat text-white/80 text-sm sm:text-[14.5px] lg:text-[15.5px] leading-[1.75] sm:leading-[1.8] font-normal max-w-2xl px-2">
             Whether planning an unhurried weekend retreat for two, a multi-generational
             family holiday, or a sacred destination celebration, our hospitality
             team will curate your stay with thoughtful care.

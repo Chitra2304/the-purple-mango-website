@@ -29,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${BASE_URL}/weddings`,
+      url: `${BASE_URL}/events`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
