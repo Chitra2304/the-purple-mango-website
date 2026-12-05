@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useCallback } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 
 const NAV_LINKS = [
@@ -15,28 +16,16 @@ const NAV_LINKS = [
 
 function MangoLogo() {
   return (
-    <Link href="/" className="flex items-center gap-2.5 group flex-shrink-0" aria-label="The Purple Mango — Home">
-      {/* Stylised mango leaf / bird SVG */}
-      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path
-          d="M16 4C10 4 4 10 4 16C4 22 8 27 16 28C14 22 15 16 20 12C24 9 29 9 29 9C29 9 26 6 22 5L20 8C19 6 17.5 4 16 4Z"
-          fill="#C9A028"
-        />
-        <path
-          d="M20 12C15 16 14 22 16 28C20 26 24 22 26 18C28 14 27 10 24 9C23 10.5 21.5 11.5 20 12Z"
-          fill="#4A2C5E"
-          opacity="0.7"
-        />
-        <circle cx="17" cy="20" r="1.5" fill="#C9A028" opacity="0.6" />
-      </svg>
-      <div className="flex flex-col leading-none">
-        <span className="font-playfair text-base font-semibold text-purple-deep tracking-wide">
-          The Purple Mango
-        </span>
-        <span className="font-montserrat text-[9px] font-medium tracking-[0.18em] text-text-muted uppercase mt-0.5">
-          Resort &amp; Retreat
-        </span>
-      </div>
+    <Link href="/" className="flex items-center group flex-shrink-0 py-1" aria-label="The Purple Mango — Home">
+      <Image
+        src="/images/logo/purple-mango-logo.png"
+        alt="The Purple Mango Resort, Lonavala"
+        width={920}
+        height={648}
+        priority
+        sizes="(max-width: 1024px) 80px, 96px"
+        className="h-12 sm:h-14 lg:h-16 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
+      />
     </Link>
   )
 }

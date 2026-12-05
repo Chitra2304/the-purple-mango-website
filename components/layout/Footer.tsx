@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import ContactForm from './ContactForm'
 
 const CONTACT = {
@@ -52,20 +53,20 @@ export default function Footer() {
           <div className="flex flex-col gap-8">
             {/* Logo */}
             <div>
-              <div className="flex items-center gap-2.5 mb-3">
-                <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-                  <path
-                    d="M16 4C10 4 4 10 4 16C4 22 8 27 16 28C14 22 15 16 20 12C24 9 29 9 29 9C29 9 26 6 22 5L20 8C19 6 17.5 4 16 4Z"
-                    fill="#C9A028"
-                  />
-                  <path
-                    d="M20 12C15 16 14 22 16 28C20 26 24 22 26 18C28 14 27 10 24 9C23 10.5 21.5 11.5 20 12Z"
-                    fill="white"
-                    opacity="0.4"
-                  />
-                </svg>
-                <span className="font-playfair text-2xl font-normal text-white tracking-tight">The Purple Mango</span>
-              </div>
+              <Link
+                href="/"
+                className="inline-flex items-center bg-white rounded-2xl px-4 py-2.5 mb-4 shadow-sm hover:opacity-95 transition-opacity"
+                aria-label="The Purple Mango — Home"
+              >
+                <Image
+                  src="/images/logo/purple-mango-logo.png"
+                  alt="The Purple Mango Resort, Lonavala"
+                  width={920}
+                  height={648}
+                  sizes="110px"
+                  className="h-14 sm:h-16 w-auto object-contain"
+                />
+              </Link>
               <p className="font-montserrat text-[13.5px] sm:text-[14px] text-white/70 leading-[1.7] max-w-xs font-normal">
                 A luxury mountain retreat in the Western Ghats at Karla, Lonavala. Pure vegetarian. Unhurried pace.
               </p>
