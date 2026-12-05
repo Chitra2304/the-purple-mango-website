@@ -5,11 +5,11 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
 const NAV_LINKS = [
+  { label: 'Home', href: '/' },
   { label: 'Rooms', href: '/rooms' },
   { label: 'Dine', href: '/dine' },
   { label: 'Activities', href: '/activities' },
   { label: 'Weddings & Events', href: '/events' },
-  { label: 'About', href: '/about' },
   { label: 'Gallery', href: '/gallery' },
 ]
 

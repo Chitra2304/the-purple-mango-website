@@ -68,8 +68,8 @@ export default function WelcomeSection() {
           <div className="relative order-1 lg:order-2">
             <div className="relative rounded-[2rem] overflow-hidden shadow-card-hover z-10 aspect-[4/5] lg:aspect-[4/5]">
               <Image
-                src="/images/welcome/welcome-terrace.jpg"
-                alt="The bougainvillea-covered stone terrace at The Purple Mango resort with panoramic Western Ghats mountain views"
+                src="/images/welcome/resort-garden-walkway.webp"
+                alt="Lush landscaped garden walkway and grounds at The Purple Mango resort in Karla, Lonavala"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover object-center"

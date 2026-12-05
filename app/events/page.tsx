@@ -84,7 +84,7 @@ export default function EventsPage() {
         <div className="container-resort mt-10 sm:mt-12">
           <div className="relative aspect-[16/10] sm:aspect-[21/9] min-h-[220px] sm:min-h-[280px] lg:min-h-[340px] rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden border border-white/15 shadow-2xl">
             <Image
-              src="/images/hero/hero-1.jpg"
+              src="/images/hero/resort-twilight-facade.webp"
               alt="Lush open-air banquet lawns with Sahyadri mountain views for weddings and events at The Purple Mango Resort in Karla, Lonavala"
               fill
               sizes="(max-width: 1280px) 100vw, 1200px"
@@ -178,8 +178,8 @@ export default function EventsPage() {
             <div className="bg-[#FAF7F2] rounded-[2rem] overflow-hidden border border-border shadow-card flex flex-col group">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <Image
-                  src="/images/hero/hero-1.jpg"
-                  alt="Open-air mountain banquet lawns framed by Karla hills at The Purple Mango Resort Lonavala"
+                  src="/images/events/resort-night-celebration.webp"
+                  alt="Evening celebration lawn illuminated for events and weddings at The Purple Mango Resort Lonavala"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -205,8 +205,8 @@ export default function EventsPage() {
             <div className="bg-[#FAF7F2] rounded-[2rem] overflow-hidden border border-border shadow-card flex flex-col group">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <Image
-                  src="/images/welcome/welcome-terrace.jpg"
-                  alt="Bougainvillea-framed mountain view stone terrace at The Purple Mango Resort Lonavala"
+                  src="/images/welcome/resort-garden-walkway.webp"
+                  alt="Scenic garden walkway and terrace grounds framed by hills at The Purple Mango Resort Lonavala"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -249,8 +249,8 @@ export default function EventsPage() {
             {/* Visual */}
             <div className="lg:col-span-5 relative aspect-[16/11] sm:aspect-[4/3] rounded-2xl overflow-hidden shadow-md">
               <Image
-                src="/images/rooms/super-deluxe.jpg"
-                alt="Super Deluxe AC Suite at The Purple Mango Resort Lonavala"
+                src="/images/rooms/superior-family-room.webp"
+                alt="Superior Family Suite at The Purple Mango Resort Lonavala"
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover object-center"

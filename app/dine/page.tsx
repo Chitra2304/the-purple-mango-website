@@ -102,8 +102,8 @@ export default function DinePage() {
             <div className="bg-white rounded-[2rem] overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border flex flex-col group">
               <div className="relative aspect-[16/10] sm:aspect-[16/9] overflow-hidden">
                 <Image
-                  src="/images/dining/family-dining.jpg"
-                  alt="Indoor dining room at The Mango Leaf restaurant with panoramic mountain valley views"
+                  src="/images/dining/restaurant-dining-hall.webp"
+                  alt="Indoor dining hall at The Mango Leaf pure vegetarian restaurant at The Purple Mango Resort"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"

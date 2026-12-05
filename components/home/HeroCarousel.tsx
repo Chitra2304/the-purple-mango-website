@@ -7,8 +7,8 @@ import Link from 'next/link'
 const SLIDES = [
   {
     id: 1,
-    src: '/images/hero/hero-1.jpg',
-    alt: 'Aerial view of The Purple Mango resort nestled in the lush green Western Ghats hills at sunset',
+    src: '/images/hero/resort-twilight-facade.webp',
+    alt: 'The Purple Mango resort exterior architecture illuminated at twilight against the Karla hills in Lonavala',
     headline: 'A Luxury Escape',
     headlineItalic: 'in the Hills of Lonavala',
     subtitle:
@@ -25,8 +25,8 @@ const SLIDES = [
   },
   {
     id: 3,
-    src: '/images/hero/hero-3.jpg',
-    alt: 'Luxurious suite interior at The Purple Mango with panoramic mountain views through floor-to-ceiling windows',
+    src: '/images/rooms/deluxe-couple-room.webp',
+    alt: 'Warm modern bedroom suite at The Purple Mango with king bed and ambient mood lighting',
     headline: 'Rest Deeply,',
     headlineItalic: 'Wake Beautifully',
     subtitle:

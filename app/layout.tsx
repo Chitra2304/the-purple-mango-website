@@ -49,10 +49,10 @@ export const metadata: Metadata = {
       'A luxury mountain retreat nestled in the mist-covered Western Ghats. Wholesome food, expansive views and unhurried hospitality.',
     images: [
       {
-        url: '/images/hero/hero-1.jpg',
-        width: 1920,
-        height: 1080,
-        alt: 'Aerial view of The Purple Mango resort in the Western Ghats hills',
+        url: '/images/hero/resort-twilight-facade.webp',
+        width: 1024,
+        height: 768,
+        alt: 'The Purple Mango resort exterior architecture illuminated at twilight in Karla, Lonavala',
       },
     ],
   },

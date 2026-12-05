@@ -27,8 +27,8 @@ export default function DiningSection() {
           <div className="relative">
             <div className="relative rounded-[2rem] overflow-hidden shadow-card-hover z-10 aspect-[4/5]">
               <Image
-                src="/images/dining/dining-food.jpg"
-                alt="Traditional Indian vegetarian dal and flatbread meal at The Purple Mango, artfully presented on stone plate"
+                src="/images/dining/restaurant-dining-hall.webp"
+                alt="Contemporary indoor dining hall at The Mango Leaf pure vegetarian restaurant at The Purple Mango Resort"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover object-center"

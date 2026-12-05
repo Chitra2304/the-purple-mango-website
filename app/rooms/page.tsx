@@ -30,19 +30,19 @@ const ROOM_CATEGORIES: RoomCategoryData[] = [
       'Hi, I would like to enquire about availability and rates for The Studio Room at The Purple Mango Resort, Lonavala.',
     images: [
       {
-        src: '/images/rooms/studio.jpg',
-        alt: 'The Studio Room at The Purple Mango Lonavala with double bed and mountain views',
+        src: '/images/rooms/studio-twin-room.webp',
+        alt: 'The Studio Room at The Purple Mango Lonavala with twin bed setup and mountain views',
         caption: 'Master bedroom with scenic hillside window framing',
       },
       {
-        src: '/images/hero/hero-3.jpg',
-        alt: 'The Studio Room interior perspective at The Purple Mango Lonavala',
-        caption: 'Cozy two-seat morning lounge and ambient lighting',
+        src: '/images/welcome/resort-garden-walkway.webp',
+        alt: 'Resort garden walkways and serene grounds near the rooms at The Purple Mango',
+        caption: 'Step outside to landscaped gardens and stone pathways',
       },
       {
-        src: '/images/welcome/welcome-terrace.jpg',
-        alt: 'The Studio Room immediate terrace surroundings at The Purple Mango Lonavala',
-        caption: 'Step outside to bougainvillea-framed stone pathways',
+        src: '/images/welcome/resort-outdoor-area.webp',
+        alt: 'Outdoor garden seating area at The Purple Mango Lonavala',
+        caption: 'Tranquil garden relaxation areas bordering Karla hills',
       },
     ],
     confirmedFeatures: [
@@ -68,19 +68,19 @@ const ROOM_CATEGORIES: RoomCategoryData[] = [
       'Hi, I would like to enquire about availability and rates for the Deluxe AC Room at The Purple Mango Resort, Lonavala.',
     images: [
       {
-        src: '/images/rooms/deluxe-haven.jpg',
-        alt: 'Deluxe AC Room suite at The Purple Mango Lonavala with family seating area',
+        src: '/images/rooms/deluxe-couple-room.webp',
+        alt: 'Deluxe AC Room suite at The Purple Mango with modern king bed and warm mood lighting',
         caption: 'Generous floor layout with dedicated group lounge',
       },
       {
-        src: '/images/hero/hero-3.jpg',
-        alt: 'Deluxe AC Room panoramic view of valley contours at The Purple Mango Lonavala',
-        caption: 'Spacious sleeping quarters with hill horizon views',
+        src: '/images/rooms/deluxe-room-angle.webp',
+        alt: 'Deluxe AC Room interior perspective at The Purple Mango Lonavala',
+        caption: 'Spacious sleeping quarters with desk and hill views',
       },
       {
-        src: '/images/hero/hero-2.jpg',
-        alt: 'Deluxe AC Room proximity to infinity pool at The Purple Mango Lonavala',
-        caption: 'Convenient ground-level access to resort amenities',
+        src: '/images/rooms/deluxe-room-bed.webp',
+        alt: 'Deluxe AC Room plush bedding details and bedside amenities',
+        caption: 'Plush bedding with quality linens and reading lamps',
       },
     ],
     confirmedFeatures: [
@@ -106,19 +106,19 @@ const ROOM_CATEGORIES: RoomCategoryData[] = [
       'Hi, I would like to enquire about availability and rates for the Super Deluxe AC Room at The Purple Mango Resort, Lonavala.',
     images: [
       {
-        src: '/images/rooms/super-deluxe.jpg',
-        alt: 'Super Deluxe AC Room at The Purple Mango Lonavala with separate living room and sundeck',
-        caption: 'Separate living room and sun deck framing the Ghats',
+        src: '/images/rooms/superior-family-room.webp',
+        alt: 'Super Deluxe Family Room at The Purple Mango Lonavala with spacious living and bed layout',
+        caption: 'Spacious family layout with king bed and scenic hill views',
       },
       {
-        src: '/images/hero/hero-3.jpg',
-        alt: 'Super Deluxe AC Room bedroom suite at The Purple Mango Lonavala',
-        caption: 'Master king bedroom with premium bespoke furnishings',
+        src: '/images/rooms/executive-suite-bathtub.webp',
+        alt: 'Executive Suite luxury deep soaking bathtub and spa washroom at The Purple Mango',
+        caption: 'Luxury marble deep-soaking bathtub in the master suite',
       },
       {
-        src: '/images/welcome/welcome-terrace.jpg',
-        alt: 'Super Deluxe AC Room tranquil terrace view at The Purple Mango Lonavala',
-        caption: 'Private outlook over Karla valley peaks',
+        src: '/images/rooms/superior-family-angle.webp',
+        alt: 'Super Deluxe Room interior perspective at The Purple Mango Lonavala',
+        caption: 'Bespoke bedroom furnishings and wide picture windows',
       },
     ],
     confirmedFeatures: [
@@ -280,8 +280,8 @@ export default function RoomsPage() {
         <div className="container-resort mt-10 sm:mt-12">
           <div className="relative aspect-[16/10] sm:aspect-[21/9] min-h-[200px] sm:min-h-[280px] lg:min-h-[340px] rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden border border-white/15 shadow-2xl">
             <Image
-              src="/images/rooms/deluxe-haven.jpg"
-              alt="Panoramic mountain view from luxury suite at The Purple Mango Resort Lonavala"
+              src="/images/hero/resort-twilight-facade.webp"
+              alt="The Purple Mango resort exterior illuminated at twilight in Karla, Lonavala"
               fill
               sizes="(max-width: 1280px) 100vw, 1200px"
               className="object-cover object-center"

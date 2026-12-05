@@ -6,8 +6,8 @@ const ROOMS = [
     name: 'The Studio Room',
     description:
       'For couples and short stays. A comfortable double bed, a spacious washroom and a cozy sitting area...',
-    imageSrc: '/images/rooms/studio.jpg',
-    imageAlt: 'The Studio Room at The Purple Mango with mountain views',
+    imageSrc: '/images/rooms/studio-twin-room.webp',
+    imageAlt: 'The Studio Room at The Purple Mango with twin bed setup and modern comforts',
     href: '/contact',
     aspectRatio: 'aspect-[4/3.2]',
     className: '',
@@ -16,8 +16,8 @@ const ROOMS = [
     name: 'Deluxe Haven AC Room',
     description:
       'Built for families. More floor space, a proper seating area for the group and modern washroom fittings...',
-    imageSrc: '/images/rooms/deluxe-haven.jpg',
-    imageAlt: 'Deluxe Haven AC Room suite at The Purple Mango with valley views',
+    imageSrc: '/images/rooms/deluxe-couple-room.webp',
+    imageAlt: 'Deluxe Haven Room at The Purple Mango with modern king bed and warm ambient lighting',
     href: '/contact',
     aspectRatio: 'aspect-[4/3.5]',
     className: 'md:-mt-6 lg:-mt-8',
@@ -26,8 +26,8 @@ const ROOMS = [
     name: 'Super Deluxe AC Room',
     description:
       'The top tier: a separate living area, bathtub and the largest entertainment setup on the property, extra...',
-    imageSrc: '/images/rooms/super-deluxe.jpg',
-    imageAlt: 'Super Deluxe AC Room at The Purple Mango with luxury lounge and mountain view',
+    imageSrc: '/images/rooms/superior-family-room.webp',
+    imageAlt: 'Super Deluxe Family Room at The Purple Mango with spacious layout and hill views',
     href: '/contact',
     aspectRatio: 'aspect-[4/3.2]',
     className: '',
