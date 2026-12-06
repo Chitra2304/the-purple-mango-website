@@ -142,7 +142,6 @@ export default function RoomComparisonTable() {
           {
             name: 'The Studio Room',
             subtitle: 'Best for Couples & Short Stays',
-            badge: 'Category 01',
             space: 'Compact double bedroom with cozy sitting corner',
             ac: 'Climate Controlled AC',
             seating: 'Cozy two-seat mountain nook',
@@ -152,7 +151,6 @@ export default function RoomComparisonTable() {
           {
             name: 'Deluxe AC Room',
             subtitle: 'Best for Families & Small Groups',
-            badge: 'Category 02',
             space: 'Generous open floor space with living zone',
             ac: 'Powerful Climate Controlled AC',
             seating: 'Spacious group/family seating lounge',
@@ -162,7 +160,6 @@ export default function RoomComparisonTable() {
           {
             name: 'Super Deluxe AC Room',
             subtitle: 'Best for Celebrations & VIP Luxury',
-            badge: 'Category 03',
             space: 'Premier suite layout with separate living area',
             ac: 'Individual Multi-zone Climate AC',
             seating: 'Separate furnished living room & plush lounge',
@@ -175,14 +172,6 @@ export default function RoomComparisonTable() {
             className="bg-white rounded-2xl p-5 sm:p-6 border border-border shadow-sm flex flex-col justify-between gap-4"
           >
             <div className="flex flex-col gap-3">
-              <div className="flex items-center justify-between gap-2">
-                <span className="font-montserrat text-[11px] font-semibold uppercase tracking-wider text-purple-muted">
-                  {item.badge}
-                </span>
-                <span className="font-montserrat text-[11px] sm:text-xs font-semibold uppercase text-gold-dark bg-gold/15 px-2.5 py-0.5 rounded-full border border-gold/30">
-                  Price on Request
-                </span>
-              </div>
               <div>
                 <h3 className="font-playfair text-xl sm:text-2xl font-normal text-purple-heading leading-tight">
                   {item.name}

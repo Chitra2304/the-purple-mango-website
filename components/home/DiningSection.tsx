@@ -5,12 +5,12 @@ const DINING_HIGHLIGHTS = [
   {
     title: 'The Mango Leaf',
     description:
-      'Our signature multi-cuisine restaurant featuring panoramic valley views.',
+      'Our open sky dining area, for meals outdoors in the fresh air.',
   },
   {
-    title: 'In-Room Dining',
+    title: 'Event Catering',
     description:
-      'Discreet, elegant service brought directly to your private sanctuary.',
+      'In-house catering for weddings, celebrations and corporate events.',
   },
 ]
 
@@ -42,7 +42,7 @@ export default function DiningSection() {
                   100% Pure Vegetarian
                 </h3>
                 <p className="font-montserrat text-xs text-text-body font-normal leading-[1.65]">
-                  A separate, dedicated Jain kitchen ensures absolute adherence to dietary principles without compromising on culinary artistry.
+                  Our restaurant serves a wide vegetarian menu, from Thalis and Indian food to Chinese and Continental, with Jain food available too.
                 </p>
               </div>
             </div>
@@ -52,7 +52,7 @@ export default function DiningSection() {
           <div className="flex flex-col gap-5 sm:gap-6">
             <div className="flex flex-col gap-2.5 sm:gap-3">
               <span className="font-montserrat text-[12px] sm:text-[13px] font-normal tracking-[0.24em] uppercase text-purple-muted">
-                DINE - PURE VEG &amp; JAIN RESTAURANT
+                RESTAURANT
               </span>
 
               <h2
@@ -73,9 +73,10 @@ export default function DiningSection() {
                 of flavor and presentation.
               </p>
               <p>
-                We maintain a strict family-first atmosphere, offering a serene
-                dining environment free from alcohol, focusing instead on the
-                purity of the food and the quality of connection around the table.
+                Breakfast, lunch and dinner are served right on the property, so a day
+                out in Lonavala or a full wedding weekend never means leaving to find
+                a meal. Hygiene comes first in our kitchen, and guests have consistently
+                praised the taste of what we serve.
               </p>
             </div>
 

@@ -121,7 +121,11 @@ const GALLERY_ITEMS: GalleryItem[] = [
 
 const CATEGORIES: Category[] = ['All', 'Property', 'Rooms', 'Dining', 'Nearby']
 
-export default function GallerySection() {
+interface GallerySectionProps {
+  showHeader?: boolean
+}
+
+export default function GallerySection({ showHeader = true }: GallerySectionProps) {
   const [activeCategory, setActiveCategory] = useState<Category>('All')
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null)
 
@@ -173,26 +177,29 @@ export default function GallerySection() {
   return (
     <section
       id="gallery"
-      aria-labelledby="gallery-heading"
-      className="bg-cream section-padding relative"
+      aria-labelledby={showHeader ? 'gallery-heading' : undefined}
+      aria-label={!showHeader ? 'Photo gallery' : undefined}
+      className={`bg-cream relative ${showHeader ? 'section-padding' : 'py-12 sm:py-16 lg:py-20'}`}
     >
       <div className="container-resort">
         {/* ── Section Header ── */}
-        <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-10 lg:mb-14">
-          <span className="font-montserrat text-[12px] sm:text-[13px] font-normal tracking-[0.24em] uppercase text-purple-muted mb-2.5 sm:mb-3">
-            VISUAL ESSENCE
-          </span>
-          <h2
-            id="gallery-heading"
-            className="font-playfair text-3xl sm:text-4xl lg:text-[2.65rem] font-normal text-purple-heading leading-[1.14] sm:leading-[1.15] tracking-tight mb-4"
-          >
-            Moments &amp; Sanctuaries
-          </h2>
-          <p className="font-montserrat text-[14.5px] sm:text-[15.5px] leading-[1.8] font-normal text-text-body">
-            Immerse yourself in the serene textures, mist-covered heights, and
-            wholesome atmospheres that define every stay at The Purple Mango.
-          </p>
-        </div>
+        {showHeader && (
+          <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-10 lg:mb-14">
+            <span className="font-montserrat text-[12px] sm:text-[13px] font-normal tracking-[0.24em] uppercase text-purple-muted mb-2.5 sm:mb-3">
+              GALLERY
+            </span>
+            <h2
+              id="gallery-heading"
+              className="font-playfair text-3xl sm:text-4xl lg:text-[2.65rem] font-normal text-purple-heading leading-[1.14] sm:leading-[1.15] tracking-tight mb-4"
+            >
+              Moments &amp; Sanctuaries
+            </h2>
+            <p className="font-montserrat text-[14.5px] sm:text-[15.5px] leading-[1.8] font-normal text-text-body">
+              Immerse yourself in the serene textures, mist-covered heights, and
+              wholesome atmospheres that define every stay at The Purple Mango.
+            </p>
+          </div>
+        )}
 
         {/* ── Category Filter Tabs ── */}
         <div
@@ -213,19 +220,17 @@ export default function GallerySection() {
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => setActiveCategory(category)}
-                className={`inline-flex items-center gap-2 font-montserrat text-xs sm:text-[13px] font-medium tracking-[0.06em] px-5 py-2.5 rounded-full transition-all duration-300 select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-gold ${
-                  isActive
+                className={`inline-flex items-center gap-2 font-montserrat text-xs sm:text-[13px] font-medium tracking-[0.06em] px-5 py-2.5 rounded-full transition-all duration-300 select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-gold ${isActive
                     ? 'bg-purple-heading text-white shadow-sm ring-1 ring-purple-heading'
                     : 'bg-white/80 hover:bg-white text-purple-heading/80 hover:text-purple-heading border border-border/80 hover:border-purple-muted/40 shadow-none'
-                }`}
+                  }`}
               >
                 <span>{category}</span>
                 <span
-                  className={`text-[10px] sm:text-[11px] font-normal px-1.5 py-0.5 rounded-full ${
-                    isActive
+                  className={`text-[10px] sm:text-[11px] font-normal px-1.5 py-0.5 rounded-full ${isActive
                       ? 'bg-white/20 text-white'
                       : 'bg-cream-dark text-text-muted'
-                  }`}
+                    }`}
                 >
                   {count}
                 </span>
@@ -239,9 +244,8 @@ export default function GallerySection() {
           {filteredItems.map((item, index) => (
             <div
               key={item.id}
-              className={`group relative rounded-[1.5rem] overflow-hidden shadow-card hover:shadow-card-hover border border-white/60 bg-cream-dark transition-all duration-500 cursor-pointer ${
-                activeCategory === 'All' ? item.spanClass : 'lg:col-span-4'
-              }`}
+              className={`group relative rounded-[1.5rem] overflow-hidden shadow-card hover:shadow-card-hover border border-white/60 bg-cream-dark transition-all duration-500 cursor-pointer ${activeCategory === 'All' ? item.spanClass : 'lg:col-span-4'
+                }`}
               onClick={() => openLightbox(index)}
               onKeyDown={(e) => {
                 if (e.key === 'Enter' || e.key === ' ') {

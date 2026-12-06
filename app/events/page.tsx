@@ -47,17 +47,9 @@ export default function EventsPage() {
       >
         <div className="container-resort relative z-10">
           <div className="flex flex-col items-center text-center max-w-3xl mx-auto gap-4">
-            <span className="font-montserrat text-xs sm:text-[13px] font-normal tracking-[0.24em] uppercase text-gold-light">
-              WEDDINGS &amp; EVENTS
-            </span>
-
             <h1 className="font-playfair text-3xl sm:text-4xl lg:text-[2.85rem] font-normal text-white leading-[1.14] sm:leading-[1.15] tracking-tight">
               Weddings &amp; Events in Karla, Lonavala
             </h1>
-
-            <p className="font-montserrat text-white/80 text-sm sm:text-[14.5px] lg:text-[15.5px] leading-[1.8] font-normal max-w-2xl">
-              An unhurried mountain sanctuary in the Western Ghats for sacred ceremonies, family milestones, and executive retreats — featuring open-air lawns, 100% pure vegetarian dining, a dedicated Jain kitchen, and a strictly alcohol-free setting.
-            </p>
 
             {/* Clear Dual CTAs */}
             <div className="pt-2 flex flex-col sm:flex-row items-center gap-3.5 sm:gap-4 w-full sm:w-auto">

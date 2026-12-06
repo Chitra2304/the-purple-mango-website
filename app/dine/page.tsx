@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import DineFaqAccordion from '@/components/dine/DineFaqAccordion'
 
 export const metadata: Metadata = {
   title: 'Pure Vegetarian & Jain Dining | The Mango Leaf at The Purple Mango Lonavala',
@@ -41,20 +40,9 @@ export default function DinePage() {
       >
         <div className="container-resort relative z-10">
           <div className="flex flex-col items-center gap-3.5 sm:gap-4 max-w-3xl mx-auto">
-            <span className="font-montserrat text-[12px] sm:text-[13px] font-normal tracking-[0.24em] uppercase text-gold-light">
-              PURE VEG &amp; JAIN DINING
-            </span>
-
             <h1 className="font-playfair text-3xl sm:text-4xl lg:text-[2.65rem] font-normal text-white leading-[1.14] sm:leading-[1.15] tracking-tight">
               100% Pure Vegetarian &amp; Jain Dining in Karla, Lonavala
             </h1>
-
-            <p className="font-montserrat text-white/80 text-[14.5px] sm:text-[15.5px] leading-[1.8] font-normal max-w-2xl mt-1">
-              Wholesome multi-cuisine vegetarian gastronomy at The Mango Leaf and
-              candlelight terrace dining, featuring a separate dedicated Jain
-              kitchen in a serene, alcohol-free family setting overlooking the
-              Western Ghats.
-            </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-3.5 sm:gap-4 pt-3 w-full sm:w-auto">
               <a
@@ -286,101 +274,6 @@ export default function DinePage() {
                 ))}
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ─── 4. DINING FAQS ─── */}
-      <section
-        id="faq"
-        aria-labelledby="faq-heading"
-        className="bg-[#FBF2ED] py-14 sm:py-18 lg:py-20 border-b border-border"
-      >
-        <div className="container-resort">
-          <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-            <span className="font-montserrat text-[12px] sm:text-[13px] font-normal tracking-[0.24em] uppercase text-purple-muted mb-2 sm:mb-3">
-              GUEST INFORMATION
-            </span>
-            <h2
-              id="faq-heading"
-              className="font-playfair text-3xl sm:text-4xl lg:text-[2.65rem] font-normal text-purple-heading leading-[1.14] sm:leading-[1.15] tracking-tight mb-3"
-            >
-              Frequently Asked Questions
-            </h2>
-            <p className="font-montserrat text-xs sm:text-[14.5px] lg:text-[15.5px] leading-[1.75] sm:leading-[1.8] font-normal text-text-body">
-              Clear answers regarding vegetarian policies, Jain meal preparation,
-              outside food restrictions, and reservation guidelines.
-            </p>
-          </div>
-
-          <DineFaqAccordion />
-        </div>
-      </section>
-
-      {/* ─── 5. FINAL RESERVATION & ENQUIRY CTA ─── */}
-      <section
-        aria-label="Enquire about dining at The Purple Mango"
-        className="bg-purple-deep text-white py-14 sm:py-18 lg:py-20 relative overflow-hidden"
-      >
-        <div className="container-resort text-center max-w-3xl mx-auto flex flex-col items-center gap-5">
-          <span className="font-montserrat text-[12px] sm:text-[13px] font-normal tracking-[0.24em] uppercase text-gold-light">
-            TABLE &amp; BANQUET RESERVATIONS
-          </span>
-
-          <h2 className="font-playfair text-3xl sm:text-4xl lg:text-[2.65rem] font-normal text-white leading-[1.14] sm:leading-[1.15] tracking-tight">
-            Reserve Your Dining Experience
-          </h2>
-
-          <p className="font-montserrat text-white/80 text-xs sm:text-[14.5px] lg:text-[15.5px] leading-[1.75] sm:leading-[1.8] font-normal max-w-2xl px-2">
-            Whether planning an intimate terrace dinner at sunset, a multi-generational
-            family celebration, or authentic satvik meals during your Karla retreat,
-            our team is here to assist you.
-          </p>
-
-          {/* Contact Details Pill Strip */}
-          <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 sm:gap-6 pt-1 text-white/90 font-montserrat text-xs sm:text-[13.5px]">
-            <a
-              href="tel:+919876543210"
-              className="flex items-center gap-2 hover:text-gold transition-colors"
-            >
-              <svg className="w-4 h-4 text-gold flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-              </svg>
-              <span>+91 98765 43210</span>
-            </a>
-            <span className="hidden sm:inline text-white/30" aria-hidden="true">
-              ·
-            </span>
-            <a
-              href="https://wa.me/919876543210?text=Hi,%20I%20would%20like%20to%20enquire%20about%20dining%20and%20table%20reservations%20at%20The%20Purple%20Mango%20Resort,%20Lonavala."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 hover:text-gold transition-colors"
-            >
-              <svg className="w-4 h-4 text-gold flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.123 1.523 5.855L.057 23.09a.75.75 0 00.93.875l5.174-1.61A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z" />
-              </svg>
-              <span>WhatsApp Reservations</span>
-            </a>
-            <span className="hidden sm:inline text-white/30" aria-hidden="true">
-              ·
-            </span>
-            <span className="text-white/70">The Mango Leaf · Karla, Lonavala</span>
-          </div>
-
-          <div className="pt-2 flex flex-col sm:flex-row items-center gap-3.5 sm:gap-4 w-full sm:w-auto">
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center font-montserrat font-semibold text-xs sm:text-[13px] tracking-[0.12em] uppercase bg-gold hover:bg-gold-hover text-gold-dark px-8 py-3.5 rounded-xl shadow-btn hover:shadow-md transition-all duration-300 text-center select-none w-full sm:w-auto"
-            >
-              Send Dining Enquiry
-            </Link>
-            <Link
-              href="/rooms"
-              className="inline-flex items-center justify-center font-montserrat font-medium text-xs sm:text-[13px] tracking-[0.08em] uppercase border border-white/30 hover:border-white text-white px-7 py-3.5 rounded-xl hover:bg-white/10 transition-all duration-300 text-center select-none w-full sm:w-auto"
-            >
-              Explore Mountain Suites
-            </Link>
           </div>
         </div>
       </section>

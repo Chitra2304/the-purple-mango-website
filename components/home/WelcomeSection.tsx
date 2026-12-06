@@ -29,27 +29,27 @@ export default function WelcomeSection() {
 
             <div className="flex flex-col gap-4 text-text-body text-[14.5px] sm:text-[15.5px] leading-[1.8] font-montserrat font-normal max-w-xl">
               <p>
-                The Purple Mango sits near the Alkesh Modi Jain Temple in Karla, a
-                short drive from central Lonavala. It&apos;s a 100% vegetarian
-                property, no non-veg, no alcohol, no smoking ; designed for
-                families, couples and groups who want a mountain break without
-                leaving their values at the door.
+                The Purple Mango sits beside the Alkesh Modi Jain Temple in Karla, a
+                short drive from central Lonavala. It includes a 100% vegetarian
+                restaurant. It is designed for weddings, celebrations and corporate gatherings,
+                as well as families, couples and groups who want a mountain break, fresh air and peace.
               </p>
               <p>
                 Jain-friendly meals are prepared with care alongside the regular
-                vegetarian menu, and every space on the property, from the rooms
-                to the banquet lawn, is built for that same easy, family-first pace.
+                vegetarian menu, so every guest at the table is looked after.
+                With rooms, a banquet hall, an outdoor lawn with valley views and a
+                swimming pool for downtime, everything for your event and your stay is in one place.
               </p>
             </div>
 
             <div>
               <Link
-                href="/about"
+                href="/activities"
                 id="welcome-discover-link"
                 className="inline-flex items-center gap-3.5 font-montserrat text-sm sm:text-[15px] font-normal text-purple-heading hover:text-gold transition-colors duration-200 group"
               >
                 <span className="h-px w-12 sm:w-14 bg-purple-muted/40 group-hover:bg-gold transition-colors duration-300 flex-shrink-0" aria-hidden="true" />
-                <span>Discover Our Story</span>
+                <span>Check Our Activities</span>
                 <svg
                   className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-purple-heading group-hover:text-gold transition-all duration-200 group-hover:translate-x-1 flex-shrink-0 -ml-1.5"
                   fill="none"

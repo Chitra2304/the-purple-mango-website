@@ -13,12 +13,10 @@ export interface RoomImage {
 export interface RoomCategoryData {
   id: string
   name: string
-  subtitle: string
   description: string
   bestFor: string
   images: RoomImage[]
   confirmedFeatures: string[]
-  priceNote: string
   whatsappMessage: string
 }
 
@@ -91,7 +89,7 @@ export default function RoomCategoryCard({
                     type="button"
                     onClick={() => setActiveImageIndex(idx)}
                     aria-label={`View photo ${idx + 1} of ${room.name}`}
-                    className={`relative w-18 h-13 sm:w-22 sm:h-15 lg:w-24 lg:h-16 rounded-xl overflow-hidden flex-shrink-0 transition-all duration-200 border-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold ${
+                    className={`relative rounded-xl overflow-hidden flex-shrink-0 transition-all duration-200 border-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold ${
                       isActive
                         ? 'border-gold shadow-sm scale-[1.02]'
                         : 'border-transparent opacity-70 hover:opacity-100'
@@ -120,24 +118,12 @@ export default function RoomCategoryCard({
         >
           {/* Header */}
           <div className="flex flex-col gap-1.5 sm:gap-2">
-            <div className="flex items-center justify-between gap-2.5 flex-wrap">
-              <span className="font-montserrat text-[11px] sm:text-xs font-semibold tracking-[0.18em] uppercase text-purple-muted">
-                Category 0{index + 1}
-              </span>
-              {/* Confirmed Price Badge */}
-              <span className="font-montserrat text-[11px] sm:text-xs font-semibold tracking-wide uppercase px-2.5 sm:px-3 py-1 rounded-full bg-gold/15 text-gold-dark border border-gold/30">
-                {room.priceNote}
-              </span>
-            </div>
             <h3
               id={`room-title-${room.id}`}
               className="font-playfair text-2xl sm:text-3xl lg:text-[2rem] font-normal text-purple-heading leading-snug tracking-tight"
             >
               {room.name}
             </h3>
-            <p className="font-montserrat text-xs sm:text-[13px] text-purple-muted font-medium">
-              {room.subtitle}
-            </p>
           </div>
 
           {/* Description */}

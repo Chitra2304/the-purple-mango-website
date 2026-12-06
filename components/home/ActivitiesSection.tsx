@@ -7,8 +7,6 @@ import Link from 'next/link'
 interface Experience {
   id: string
   title: string
-  category: string
-  tagline: string
   description: string
   src: string
   alt: string
@@ -22,36 +20,30 @@ const EXPERIENCES: Experience[] = [
   {
     id: 'weddings',
     title: 'Weddings & Corporate Gatherings',
-    category: 'Celebrations',
-    tagline: 'Lush Mountain Lawns & Curated Hospitality',
     description:
       'Sprawling open-air banquet lawns framed by the Sahyadri mountains. Designed for sacred wedding vows, intimate family milestones, and focused executive leadership retreats with customized 100% vegetarian banquet catering.',
     src: '/images/events/resort-night-celebration.webp',
     alt: 'Evening illuminated celebration lawn at The Purple Mango Resort for weddings and gatherings',
     comingSoon: false,
-    highlights: ['500+ Guest Capacity', 'Custom Pure Veg & Jain Menus', 'Panoramic Valley Lawns'],
+    highlights: ['Banquet Hall', 'In-House Catering', 'Panoramic Lawn'],
     spanClass: 'lg:col-span-12',
     aspectRatio: 'aspect-[16/5.2] sm:aspect-[16/4.5] min-h-[200px] sm:min-h-[230px] lg:min-h-[250px]',
   },
   {
     id: 'infinity-pool',
-    title: 'Cliffside Infinity Pool',
-    category: 'Resort Leisure',
-    tagline: 'Morning Mist & Valley Panoramas',
+    title: 'Swimming Pool & Rain Dance',
     description:
       'Lounge beside our temperature-balanced infinity pool as clouds drift gently below the horizon. A tranquil water retreat designed to restore your inner rhythm.',
     src: '/images/hero/hero-2.jpg',
     alt: 'Luxury infinity pool overlooking misty valley in Lonavala',
-    comingSoon: true,
-    highlights: ['Valley Views', 'Sun Loungers', 'Quiet Zone'],
+    comingSoon: false,
+    highlights: ['Rain Dance Arena', 'Showers, Changing Rooms & Lockers', 'Quiet Zone'],
     spanClass: 'lg:col-span-7',
     aspectRatio: 'aspect-[16/7.2] min-h-[175px] sm:min-h-[195px]',
   },
   {
     id: 'mountain-trails',
     title: 'Mountain Vistas & Trails',
-    category: 'Nature',
-    tagline: 'Guided Walks & Karla Hill Serenity',
     description:
       'Explore winding trailheads and scenic lookout points. Breathe crisp, unpolluted mountain air and experience birdsong amidst the Western Ghats.',
     src: '/images/gallery/tiger-point.webp',
@@ -63,23 +55,19 @@ const EXPERIENCES: Experience[] = [
   },
   {
     id: 'terrace-dining',
-    title: 'Candlelight Terrace Dining',
-    category: 'Culinary Craft',
-    tagline: 'Starlit Evenings & Pure Flavours',
+    title: 'Dine Indoors or Under the Open Sky',
     description:
       'Savour farm-to-table vegetarian delicacies on open stone terraces as dusk settles over the hills and lanterns illuminate the evening.',
     src: '/images/hero/hero-4.jpg',
     alt: 'Candlelight open-air terrace dining under mountain skies at golden hour',
     comingSoon: false,
-    highlights: ['Pure Veg & Jain Specialities', 'Open-Air Seating', 'Romantic Ambiance'],
+    highlights: ['In-House Restaurant', 'Open-Air Seating', 'Romantic Ambiance', 'Buffets Available'],
     spanClass: 'lg:col-span-12',
     aspectRatio: 'aspect-[16/4.2] min-h-[165px] sm:min-h-[185px]',
   },
   {
     id: 'wellness',
-    title: 'Yoga & Wellness Pavilion',
-    category: 'Rejuvenation',
-    tagline: 'Mindfulness, Breathwork & Holistic Calm',
+    title: 'Alkesh Temple',
     description:
       'An open-air timber deck dedicated to morning yoga, guided pranayama meditation, and restorative wellness therapies.',
     src: '/images/welcome/resort-temple-garden.webp',
@@ -90,9 +78,7 @@ const EXPERIENCES: Experience[] = [
   },
   {
     id: 'fitness',
-    title: 'Fitness & Motion Studio',
-    category: 'Vitality',
-    tagline: 'Cardio & Strength with Scenic Outlook',
+    title: 'Gym',
     description:
       'A thoughtfully equipped workout space featuring premium cardio and functional strength equipment with nature views.',
     src: '/images/activities/fitness-gym.webp',
@@ -103,9 +89,7 @@ const EXPERIENCES: Experience[] = [
   },
   {
     id: 'rain-dance',
-    title: 'Rain Dance Arena',
-    category: 'Entertainment',
-    tagline: 'Rhythmic Music & Joyous Outdoor Sprays',
+    title: 'Kid\'s Activity Space',
     description:
       'A landscaped outdoor mist and rain dance facility with integrated sound design for unforgettable family celebrations and group bonding.',
     src: '/images/activities/outdoor-playground.webp',
@@ -117,8 +101,6 @@ const EXPERIENCES: Experience[] = [
   {
     id: 'game-zone',
     title: 'Indoor Game Zone',
-    category: 'Recreation',
-    tagline: 'Billiards, Table Tennis & Classic Board Games',
     description:
       'A dedicated family recreation lounge featuring table tennis, pool tables, foosball, and a curated library of board games.',
     src: '/images/activities/indoor-games-room.webp',
@@ -167,9 +149,8 @@ export default function ActivitiesSection() {
               tabIndex={0}
               role="button"
               aria-label={`View experience details: ${exp.title}`}
-              className={`group relative rounded-[1.25rem] sm:rounded-[1.4rem] overflow-hidden shadow-card hover:shadow-card-hover border border-white/60 bg-cream-dark transition-all duration-500 cursor-pointer flex flex-col justify-end ${
-                exp.spanClass ? exp.spanClass : 'lg:col-span-6'
-              }`}
+              className={`group relative rounded-[1.25rem] sm:rounded-[1.4rem] overflow-hidden shadow-card hover:shadow-card-hover border border-white/60 bg-cream-dark transition-all duration-500 cursor-pointer flex flex-col justify-end ${exp.spanClass ? exp.spanClass : 'lg:col-span-6'
+                }`}
             >
               {/* Background Image Container */}
               <div className={`relative w-full h-full ${exp.aspectRatio}`}>
@@ -205,9 +186,6 @@ export default function ActivitiesSection() {
                       <h3 className="font-playfair text-base sm:text-lg lg:text-[1.35rem] font-normal text-white leading-tight group-hover:text-gold-light transition-colors duration-200">
                         {exp.title}
                       </h3>
-                      <p className="font-montserrat text-xs sm:text-[12.5px] text-white/85 font-light tracking-wide mt-1 sm:mt-1.5 line-clamp-1">
-                        {exp.tagline}
-                      </p>
                     </div>
 
                     {/* Circular Action Arrow */}
@@ -245,10 +223,10 @@ export default function ActivitiesSection() {
           <div className="inline-flex flex-col sm:flex-row items-center justify-center gap-4 bg-white/80 backdrop-blur-sm px-6 py-3.5 sm:px-7 sm:py-4 rounded-[1.5rem] border border-border shadow-sm max-w-2xl mx-auto">
             <div className="text-left">
               <h4 className="font-playfair text-base sm:text-lg font-normal text-purple-heading">
-                Planning a Wedding or Group Retreat?
+                Planning a Wedding or Corporate Training?
               </h4>
               <p className="font-montserrat text-xs sm:text-[12.5px] text-text-body font-normal mt-0.5">
-                Our bespoke event planners will tailor schedules, accommodation, and Jain catering.
+                Our bespoke event planners will tailor schedules, accommodation, and catering.
               </p>
             </div>
             <Link
@@ -296,9 +274,6 @@ export default function ActivitiesSection() {
               </button>
 
               <div className="absolute bottom-4 left-6 right-6">
-                <span className="font-montserrat text-[10px] sm:text-[11px] font-semibold tracking-[0.16em] uppercase bg-gold text-gold-dark px-3 py-1 rounded-full">
-                  {activeModal.category}
-                </span>
                 <h3 className="font-playfair text-2xl sm:text-3xl font-normal text-white mt-2 leading-snug">
                   {activeModal.title}
                 </h3>

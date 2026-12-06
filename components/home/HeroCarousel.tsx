@@ -18,10 +18,10 @@ const SLIDES = [
     id: 2,
     src: '/images/hero/hero-2.jpg',
     alt: 'Luxury infinity pool at The Purple Mango resort overlooking misty Western Ghats valley',
-    headline: 'Serenity Above',
-    headlineItalic: 'the Clouds',
+    headline: 'Swim, Splash &',
+    headlineItalic: 'Dance',
     subtitle:
-      'Unwind beside our infinity pool as morning mist rolls over emerald valleys. Every moment here is designed to slow you down and open your eyes.',
+      'Take a dip in our swimming pool, or dance in the rain at our rain dance arena. Shower rooms, changing rooms and lockers are right beside the pool, so you can arrive, swim and get comfortable without any fuss.',
   },
   {
     id: 3,
@@ -39,7 +39,7 @@ const SLIDES = [
     headline: 'Dine Under',
     headlineItalic: 'the Open Sky',
     subtitle:
-      'Our open terrace restaurant brings farm-fresh, 100% vegetarian flavours to a setting where mountain air, candlelight and good conversation converge.',
+      'Enjoy freshly cooked 100% vegetarian food in our restaurant, or dine outdoors, surrounded by greenery and fresh air.',
   },
 ]
 
