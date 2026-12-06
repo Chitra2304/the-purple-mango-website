@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 const DINING_HIGHLIGHTS = [
   {
-    title: 'The Mango Leaf',
+    title: 'Open-Air Dining',
     description:
       'Our open sky dining area, for meals outdoors in the fresh air.',
   },
