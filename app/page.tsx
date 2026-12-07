@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import HeroCarousel from '@/components/home/HeroCarousel'
 import WelcomeSection from '@/components/home/WelcomeSection'
 import RoomsSection from '@/components/home/RoomsSection'
+import TestimonialsSection from '@/components/home/TestimonialsSection'
 import DiningSection from '@/components/home/DiningSection'
 import ActivitiesSection from '@/components/home/ActivitiesSection'
 import GallerySection from '@/components/home/GallerySection'
@@ -21,6 +22,7 @@ export default function HomePage() {
       <HeroCarousel />
       <WelcomeSection />
       <RoomsSection />
+      <TestimonialsSection />
       <DiningSection />
       <ActivitiesSection />
       <GallerySection />

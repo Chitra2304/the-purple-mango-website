@@ -13,16 +13,9 @@ export const metadata: Metadata = {
 export default function ActivitiesPage() {
   return (
     <>
-      {/* Page Hero Header */}
-      <div className="bg-purple-deep text-white py-16 lg:py-20 text-center">
-        <div className="container-resort">
-          <div className="flex flex-col items-center gap-3 max-w-2xl mx-auto">
-            <h1 className="font-playfair text-3xl sm:text-4xl lg:text-[2.65rem] font-normal text-white leading-[1.14] sm:leading-[1.15] tracking-tight">
-              Life in the Western Ghats
-            </h1>
-          </div>
-        </div>
-      </div>
+      <h1 className="sr-only">
+        Activities &amp; Experiences at The Purple Mango Resort Lonavala
+      </h1>
 
       {/* Main Activities Section */}
       <ActivitiesSection />

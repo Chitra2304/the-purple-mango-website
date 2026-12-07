@@ -13,16 +13,9 @@ export const metadata: Metadata = {
 export default function GalleryPage() {
   return (
     <>
-      {/* Page Hero Header */}
-      <div className="bg-purple-deep text-white py-16 lg:py-20 text-center">
-        <div className="container-resort">
-          <div className="flex flex-col items-center gap-3 max-w-2xl mx-auto">
-            <h1 className="font-playfair text-3xl sm:text-4xl lg:text-[2.65rem] font-normal text-white leading-[1.14] sm:leading-[1.15] tracking-tight">
-              A Glimpse of Serenity
-            </h1>
-          </div>
-        </div>
-      </div>
+      <h1 className="sr-only">
+        Visual Gallery — The Purple Mango Resort Lonavala
+      </h1>
 
       {/* Gallery Main Section */}
       <GallerySection showHeader={false} />

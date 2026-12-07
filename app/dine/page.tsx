@@ -14,21 +14,11 @@ export const metadata: Metadata = {
 export default function DinePage() {
   return (
     <>
-      {/* ─── 1. PAGE HERO HEADER ─── */}
-      <section
-        aria-label="Dining overview at The Purple Mango"
-        className="bg-purple-deep text-white py-16 lg:py-20 text-center relative overflow-hidden"
-      >
-        <div className="container-resort relative z-10">
-          <div className="flex flex-col items-center gap-3.5 sm:gap-4 max-w-3xl mx-auto">
-            <h1 className="font-playfair text-3xl sm:text-4xl lg:text-[2.65rem] font-normal text-white leading-[1.14] sm:leading-[1.15] tracking-tight">
-              Meals Worth Gathering For
-            </h1>
-          </div>
-        </div>
-      </section>
+      <h1 className="sr-only">
+        Restaurant &amp; Pure Vegetarian Dining at The Purple Mango
+      </h1>
 
-      {/* ─── 2. DINING VENUES & SETTINGS ─── */}
+      {/* ─── 1. DINING VENUES & SETTINGS ─── */}
       <section
         id="venues"
         aria-label="Dining venues at The Purple Mango"
