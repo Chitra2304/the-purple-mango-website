@@ -16,8 +16,8 @@ const SLIDES = [
   },
   {
     id: 2,
-    src: '/images/hero/hero-2.jpg',
-    alt: 'Luxury infinity pool at The Purple Mango resort overlooking misty Western Ghats valley',
+    src: '/images/activities/swimming-pool-rain-dance.webp',
+    alt: 'Illuminated swimming pool with cascading fountains and rain dance area at The Purple Mango Resort Lonavala',
     headline: 'Swim, Splash &',
     headlineItalic: 'Dance',
     subtitle:
@@ -34,8 +34,8 @@ const SLIDES = [
   },
   {
     id: 4,
-    src: '/images/hero/hero-4.jpg',
-    alt: 'Open-air terrace dining at The Purple Mango resort with candle lanterns and valley views at golden hour',
+    src: '/images/dining/open-air-dining.webp',
+    alt: 'Open-air courtyard dining with warm string lights and tables at twilight at The Purple Mango Resort',
     headline: 'Dine Under',
     headlineItalic: 'the Open Sky',
     subtitle:

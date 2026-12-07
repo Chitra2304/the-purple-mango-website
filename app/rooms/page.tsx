@@ -171,7 +171,7 @@ const AMENITIES_PRESENT = [
     ),
   },
   {
-    title: 'Connected to Pune Highway',
+    title: 'Connected to old Mumbai-Pune Highway',
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8} aria-hidden="true">
         <rect x="4" y="3.5" width="16" height="17" rx="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -272,20 +272,16 @@ export default function RoomsPage() {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-6">
             {[
               {
-                value: '40 Rooms',
-                label: 'Boutique Mountain Capacity',
+                value: 'Destination Weddings',
               },
               {
-                value: '100% Pure Veg',
-                label: 'Dedicated Vegetarian Resort',
+                value: '42 Rooms',
               },
               {
-                value: 'Jain-Friendly',
-                label: 'Authentic Satvik Kitchen',
+                value: 'Lonavala Tour',
               },
               {
-                value: 'Family & Group Friendly',
-                label: 'Spacious Layouts',
+                value: 'Cab Service Available',
               },
             ].map((fact) => (
               <div
@@ -294,9 +290,6 @@ export default function RoomsPage() {
               >
                 <span className="font-playfair text-xl sm:text-2xl font-normal text-purple-heading">
                   {fact.value}
-                </span>
-                <span className="font-montserrat text-[10px] sm:text-xs text-text-muted mt-1 uppercase tracking-wider font-medium text-center">
-                  {fact.label}
                 </span>
               </div>
             ))}
@@ -311,117 +304,117 @@ export default function RoomsPage() {
         className="bg-[#FBF2ED] py-12 sm:py-16 lg:py-20"
       >
         <div className="container-resort">
-            <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-8 sm:mb-10">
-              <h2
-                id="room-categories-heading"
-                className="font-playfair text-2xl sm:text-3xl lg:text-[2.35rem] font-normal text-purple-heading leading-[1.14] sm:leading-[1.15] tracking-tight"
+          <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+            <h2
+              id="room-categories-heading"
+              className="font-playfair text-2xl sm:text-3xl lg:text-[2.35rem] font-normal text-purple-heading leading-[1.14] sm:leading-[1.15] tracking-tight"
+            >
+              Tailored Room Categories
+            </h2>
+          </div>
+
+          <div className="flex flex-col gap-8 sm:gap-10 lg:gap-12">
+            {ROOM_CATEGORIES.map((room, index) => (
+              <RoomCategoryCard
+                key={room.id}
+                room={room}
+                index={index}
+                reverse={index % 2 === 1}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ─── 4. ROOM COMPARISON (Confirmed Attributes Only) ─── */}
+      <section
+        id="room-comparison"
+        aria-labelledby="comparison-heading"
+        className="bg-white py-12 sm:py-16 lg:py-20 border-t border-border"
+      >
+        <div className="container-resort">
+          <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+            <h2
+              id="comparison-heading"
+              className="font-playfair text-2xl sm:text-3xl lg:text-[2.35rem] font-normal text-purple-heading leading-[1.14] sm:leading-[1.15] tracking-tight"
+            >
+              Room Comparison
+            </h2>
+          </div>
+
+          <RoomComparisonTable />
+        </div>
+      </section>
+
+      {/* ─── 5. AMENITIES PRESENT ─── */}
+      <section
+        id="room-amenities"
+        aria-labelledby="amenities-heading"
+        className="bg-[#FBF2ED] py-12 sm:py-16 lg:py-20 border-t border-border"
+      >
+        <div className="container-resort">
+          <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+            <h2
+              id="amenities-heading"
+              className="font-playfair text-2xl sm:text-3xl lg:text-[2.35rem] font-normal text-purple-heading leading-[1.14] sm:leading-[1.15] tracking-tight"
+            >
+              Amenities Present
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6">
+            {AMENITIES_PRESENT.map((amenity) => (
+              <div
+                key={amenity.title}
+                className="bg-white rounded-2xl p-5 sm:p-6 border border-border shadow-sm flex items-center gap-4 min-h-[84px] sm:min-h-[92px] transition-transform duration-200 hover:-translate-y-0.5"
               >
-                Tailored Room Categories
-              </h2>
-            </div>
-
-              <div className="flex flex-col gap-8 sm:gap-10 lg:gap-12">
-                {ROOM_CATEGORIES.map((room, index) => (
-                  <RoomCategoryCard
-                    key={room.id}
-                    room={room}
-                    index={index}
-                    reverse={index % 2 === 1}
-                  />
-                ))}
+                <div className="w-12 h-12 rounded-xl bg-gold/15 text-gold-dark flex items-center justify-center flex-shrink-0">
+                  {amenity.icon}
+                </div>
+                <h3 className="font-playfair text-base sm:text-lg font-normal text-purple-heading leading-snug">
+                  {amenity.title}
+                </h3>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ─── 6. CONTEXTUAL EXPLORATION BANNER ─── */}
+      <section
+        aria-label="Explore dining, events, and activities"
+        className="bg-white py-14 sm:py-16 lg:py-20 border-t border-border"
+      >
+        <div className="container-resort">
+          <div className="p-6 sm:p-8 lg:p-10 rounded-[1.75rem] bg-purple-deep text-white flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left shadow-card">
+            <div>
+              <p className="font-playfair text-xl sm:text-2xl font-normal text-white">
+                Craving continental delicacies during your stay?
+              </p>
             </div>
-          </section>
-
-          {/* ─── 4. ROOM COMPARISON (Confirmed Attributes Only) ─── */}
-          <section
-            id="room-comparison"
-            aria-labelledby="comparison-heading"
-            className="bg-white py-12 sm:py-16 lg:py-20 border-t border-border"
-          >
-            <div className="container-resort">
-                <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-8 sm:mb-10">
-                  <h2
-                    id="comparison-heading"
-                    className="font-playfair text-2xl sm:text-3xl lg:text-[2.35rem] font-normal text-purple-heading leading-[1.14] sm:leading-[1.15] tracking-tight"
-                  >
-                    Room Comparison
-                  </h2>
-                </div>
-
-                <RoomComparisonTable />
-              </div>
-          </section>
-
-          {/* ─── 5. AMENITIES PRESENT ─── */}
-          <section
-            id="room-amenities"
-            aria-labelledby="amenities-heading"
-            className="bg-[#FBF2ED] py-12 sm:py-16 lg:py-20 border-t border-border"
-          >
-            <div className="container-resort">
-                <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-8 sm:mb-10">
-                  <h2
-                    id="amenities-heading"
-                    className="font-playfair text-2xl sm:text-3xl lg:text-[2.35rem] font-normal text-purple-heading leading-[1.14] sm:leading-[1.15] tracking-tight"
-                  >
-                    Amenities Present
-                  </h2>
-                </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6">
-                    {AMENITIES_PRESENT.map((amenity) => (
-                      <div
-                        key={amenity.title}
-                        className="bg-white rounded-2xl p-5 sm:p-6 border border-border shadow-sm flex items-center gap-4 min-h-[84px] sm:min-h-[92px] transition-transform duration-200 hover:-translate-y-0.5"
-                      >
-                        <div className="w-12 h-12 rounded-xl bg-gold/15 text-gold-dark flex items-center justify-center flex-shrink-0">
-                          {amenity.icon}
-                        </div>
-                          <h3 className="font-playfair text-base sm:text-lg font-normal text-purple-heading leading-snug">
-                            {amenity.title}
-                          </h3>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </section>
-
-              {/* ─── 6. CONTEXTUAL EXPLORATION BANNER ─── */}
-              <section
-                aria-label="Explore dining, events, and activities"
-                className="bg-white py-14 sm:py-16 lg:py-20 border-t border-border"
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3 w-full md:w-auto flex-shrink-0">
+              <Link
+                href="/dine"
+                className="inline-flex items-center justify-center font-montserrat font-semibold text-xs tracking-wider uppercase bg-gold hover:bg-gold-hover text-gold-dark px-5 py-3 rounded-xl transition-all duration-300 w-full sm:w-auto text-center"
               >
-                <div className="container-resort">
-                    <div className="p-6 sm:p-8 lg:p-10 rounded-[1.75rem] bg-purple-deep text-white flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left shadow-card">
-                      <div>
-                        <p className="font-playfair text-xl sm:text-2xl font-normal text-white">
-                          Craving continental delicacies during your stay?
-                        </p>
-                      </div>
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3 w-full md:w-auto flex-shrink-0">
-                          <Link
-                            href="/dine"
-                            className="inline-flex items-center justify-center font-montserrat font-semibold text-xs tracking-wider uppercase bg-gold hover:bg-gold-hover text-gold-dark px-5 py-3 rounded-xl transition-all duration-300 w-full sm:w-auto text-center"
-                          >
-                            Explore Dining
-                          </Link>
-                          <Link
-                            href="/events"
-                            className="inline-flex items-center justify-center font-montserrat font-medium text-xs tracking-wider uppercase border border-white/40 hover:border-white text-white px-5 py-3 rounded-xl transition-all duration-300 w-full sm:w-auto text-center"
-                          >
-                            Weddings &amp; Events
-                          </Link>
-                          <Link
-                            href="/activities"
-                            className="inline-flex items-center justify-center font-montserrat font-medium text-xs tracking-wider uppercase border border-white/40 hover:border-white text-white px-5 py-3 rounded-xl transition-all duration-300 w-full sm:w-auto text-center"
-                          >
-                            Activities
-                          </Link>
-                        </div>
-                      </div>
-                    </div>
-                  </section>
-                </>
-                )
+                Explore Dining
+              </Link>
+              <Link
+                href="/events"
+                className="inline-flex items-center justify-center font-montserrat font-medium text-xs tracking-wider uppercase border border-white/40 hover:border-white text-white px-5 py-3 rounded-xl transition-all duration-300 w-full sm:w-auto text-center"
+              >
+                Weddings &amp; Events
+              </Link>
+              <Link
+                href="/activities"
+                className="inline-flex items-center justify-center font-montserrat font-medium text-xs tracking-wider uppercase border border-white/40 hover:border-white text-white px-5 py-3 rounded-xl transition-all duration-300 w-full sm:w-auto text-center"
+              >
+                Activities
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  )
 }

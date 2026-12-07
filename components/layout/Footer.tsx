@@ -61,8 +61,8 @@ export default function Footer() {
                 <Image
                   src="/images/logo/purple-mango-logo.png"
                   alt="The Purple Mango Resort, Lonavala"
-                  width={920}
-                  height={648}
+                  width={816}
+                  height={520}
                   sizes="110px"
                   className="h-14 sm:h-16 w-auto object-contain"
                 />

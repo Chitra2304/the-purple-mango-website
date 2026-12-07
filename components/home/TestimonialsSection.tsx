@@ -5,20 +5,23 @@ import Image from 'next/image'
 
 const COLLAGE_PHOTOS = [
   {
-    src: '/images/welcome/resort-outdoor-area.webp',
-    alt: 'Lush garden walkway and sunlit lawn at The Purple Mango Resort Lonavala',
+    src: '/images/testimonials/testimonial-dosa.webp',
+    alt: 'Crispy masala dosa served with coconut chutney, sambar, cold coffee, and lassi at The Purple Mango',
+    imgClass: 'object-cover object-[50%_58%]',
     className:
       'top-0 right-3 sm:right-5 w-[140px] sm:w-[162px] lg:w-[144px] xl:w-[168px] rotate-[7deg] z-10',
   },
   {
-    src: '/images/events/resort-night-celebration.webp',
+    src: '/images/testimonials/testimonial-lawn.webp',
     alt: 'Illuminated twilight courtyard and evening lawns at The Purple Mango Lonavala',
+    imgClass: 'object-cover object-center',
     className:
       'top-[96px] sm:top-[110px] right-0 w-[146px] sm:w-[168px] lg:w-[148px] xl:w-[174px] -rotate-[5deg] z-20',
   },
   {
-    src: '/images/dining/food-pulao-raita.webp',
-    alt: 'Fresh pure vegetarian pulao, raita and Indian dining spread at The Purple Mango',
+    src: '/images/testimonials/testimonial-games.webp',
+    alt: 'Guests playing carrom alongside the table tennis lounge in the indoor games room at The Purple Mango',
+    imgClass: 'object-cover object-[50%_56%]',
     className:
       'bottom-1 right-4 sm:right-7 w-[146px] sm:w-[168px] lg:w-[148px] xl:w-[174px] rotate-[8deg] z-10',
   },
@@ -337,9 +340,9 @@ export default function TestimonialsSection() {
                       alt={photo.alt}
                       fill
                       sizes="(max-width: 640px) 150px, 175px"
-                      className="object-cover"
+                      className={photo.imgClass}
                       loading="lazy"
-                      quality={80}
+                      quality={82}
                     />
                   </div>
                 </div>

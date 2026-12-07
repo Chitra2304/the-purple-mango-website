@@ -28,14 +28,15 @@ export default function DinePage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 items-stretch">
             {/* ── Venue 1: The Mango Leaf Restaurant ── */}
             <div className="bg-white rounded-[2rem] overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border flex flex-col group">
-              <div className="relative aspect-[16/10] sm:aspect-[16/9] overflow-hidden">
+              <div className="relative aspect-[4/3] overflow-hidden">
                 <Image
-                  src="/images/dining/restaurant-dining-hall.webp"
-                  alt="Indoor dining hall at The Mango Leaf pure vegetarian restaurant at The Purple Mango Resort"
+                  src="/images/dining/modern-dining-lounge.webp"
+                  alt="Modern pure vegetarian indoor restaurant lounge with tan banquette seating and wood tables at The Purple Mango Resort"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
-                  quality={85}
+                  priority
+                  unoptimized
                 />
               </div>
 
@@ -55,14 +56,15 @@ export default function DinePage() {
 
             {/* ── Venue 2: Candlelight Terrace Dining ── */}
             <div className="bg-white rounded-[2rem] overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border flex flex-col group">
-              <div className="relative aspect-[16/10] sm:aspect-[16/9] overflow-hidden">
+              <div className="relative aspect-[4/3] overflow-hidden">
                 <Image
-                  src="/images/hero/hero-4.jpg"
-                  alt="Open-air candlelight terrace dining under mountain skies at golden hour at The Purple Mango"
+                  src="/images/dining/open-air-dining.webp"
+                  alt="Open-air courtyard dining with warm string lights and tables at twilight at The Purple Mango Resort"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
-                  quality={85}
+                  priority
+                  unoptimized
                 />
               </div>
 

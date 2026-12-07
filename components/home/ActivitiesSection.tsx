@@ -14,6 +14,7 @@ interface Experience {
   highlights?: string[]
   spanClass?: string
   aspectRatio?: string
+  unoptimized?: boolean
 }
 
 const EXPERIENCES: Experience[] = [
@@ -22,20 +23,21 @@ const EXPERIENCES: Experience[] = [
     title: 'Weddings & Corporate Gatherings',
     description:
       'Sprawling open-air banquet lawns framed by the Sahyadri mountains. Designed for sacred wedding vows, intimate family milestones, and focused executive leadership retreats with customized 100% vegetarian banquet catering.',
-    src: '/images/events/resort-night-celebration.webp',
-    alt: 'Evening illuminated celebration lawn at The Purple Mango Resort for weddings and gatherings',
+    src: '/images/activities/weddings-banquet-banner.webp',
+    alt: 'Indoor banquet hall with gold draped round tables for weddings and corporate gatherings at The Purple Mango Resort Lonavala',
     comingSoon: false,
-    highlights: ['Banquet Hall', 'In-House Catering', 'Panoramic Lawn'],
+    highlights: ['Banquet Hall', 'In-House Catering', 'Panoramic Lawn', 'Corporate Meeting', 'Parties & Celebrations'],
     spanClass: 'lg:col-span-12',
-    aspectRatio: 'aspect-[16/5.2] sm:aspect-[16/4.5] min-h-[200px] sm:min-h-[230px] lg:min-h-[250px]',
+    aspectRatio: 'aspect-[16/7.2] sm:aspect-[16/4.6]',
+    unoptimized: true,
   },
   {
     id: 'infinity-pool',
     title: 'Swimming Pool & Rain Dance',
     description:
       'Lounge beside our temperature-balanced infinity pool as clouds drift gently below the horizon. A tranquil water retreat designed to restore your inner rhythm.',
-    src: '/images/hero/hero-2.jpg',
-    alt: 'Luxury infinity pool overlooking misty valley in Lonavala',
+    src: '/images/activities/swimming-pool-rain-dance.webp',
+    alt: 'Illuminated swimming pool with cascading fountains and rain dance area at The Purple Mango Resort Lonavala',
     comingSoon: false,
     highlights: ['Rain Dance Arena', 'Showers, Changing Rooms & Lockers', 'Quiet Zone'],
     spanClass: 'lg:col-span-7',
@@ -58,20 +60,21 @@ const EXPERIENCES: Experience[] = [
     title: 'Dine Indoors or Under the Open Sky',
     description:
       'Savour farm-to-table vegetarian delicacies on open stone terraces as dusk settles over the hills and lanterns illuminate the evening.',
-    src: '/images/hero/hero-4.jpg',
-    alt: 'Candlelight open-air terrace dining under mountain skies at golden hour',
+    src: '/images/activities/open-sky-dining-banner.webp',
+    alt: 'Poolside open-air lawn dining with warm string lights and wooden tables at twilight at The Purple Mango Resort',
     comingSoon: false,
     highlights: ['In-House Restaurant', 'Open-Air Seating', 'Romantic Ambiance', 'Buffets Available'],
     spanClass: 'lg:col-span-12',
-    aspectRatio: 'aspect-[16/4.2] min-h-[165px] sm:min-h-[185px]',
+    aspectRatio: 'aspect-[16/7.2] sm:aspect-[16/6]',
+    unoptimized: true,
   },
   {
     id: 'wellness',
     title: 'Alkesh Temple',
     description:
       'An open-air timber deck dedicated to morning yoga, guided pranayama meditation, and restorative wellness therapies.',
-    src: '/images/welcome/resort-temple-garden.webp',
-    alt: 'Peaceful garden grounds near the Jain temple ideal for morning meditation and wellness',
+    src: '/images/activities/alkesh-temple.webp',
+    alt: 'Alkesh Modi Jain Temple beside The Purple Mango Resort under clear blue skies in Karla, Lonavala',
     comingSoon: false,
     spanClass: 'sm:col-span-1 lg:col-span-3',
     aspectRatio: 'aspect-[4/2.7] min-h-[145px] sm:min-h-[160px]',
@@ -103,8 +106,8 @@ const EXPERIENCES: Experience[] = [
     title: 'Indoor Game Zone',
     description:
       'A dedicated family recreation lounge featuring table tennis, pool tables, foosball, and a curated library of board games.',
-    src: '/images/activities/indoor-games-room.webp',
-    alt: 'Indoor games room at The Purple Mango featuring carrom and chess tables',
+    src: '/images/activities/indoor-game-zone.webp',
+    alt: 'Spacious indoor games room at The Purple Mango featuring table tennis, carrom boards, chess, and foosball',
     comingSoon: false,
     spanClass: 'sm:col-span-1 lg:col-span-3',
     aspectRatio: 'aspect-[4/2.7] min-h-[145px] sm:min-h-[160px]',
@@ -158,10 +161,15 @@ export default function ActivitiesSection() {
                   src={exp.src}
                   alt={exp.alt}
                   fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 100vw"
+                  sizes={
+                    exp.spanClass?.includes('col-span-12')
+                      ? '(max-width: 1280px) 100vw, 1216px'
+                      : '(max-width: 768px) 100vw, 50vw'
+                  }
                   className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                   loading="lazy"
                   quality={85}
+                  unoptimized={exp.unoptimized}
                 />
 
                 {/* Multi-stage Ambient Gradient Scrim */}

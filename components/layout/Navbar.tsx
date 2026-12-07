@@ -20,8 +20,8 @@ function MangoLogo() {
       <Image
         src="/images/logo/purple-mango-logo.png"
         alt="The Purple Mango Resort, Lonavala"
-        width={920}
-        height={648}
+        width={816}
+        height={520}
         priority
         sizes="(max-width: 1024px) 80px, 96px"
         className="h-12 sm:h-14 lg:h-16 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"

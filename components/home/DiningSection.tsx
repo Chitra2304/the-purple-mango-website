@@ -25,10 +25,10 @@ export default function DiningSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* ── Left: Food Image ── */}
           <div className="relative">
-            <div className="relative rounded-[2rem] overflow-hidden shadow-card-hover z-10 aspect-[4/5]">
+            <div className="relative rounded-[2rem] overflow-hidden shadow-card-hover z-10 aspect-[4/3]">
               <Image
-                src="/images/dining/restaurant-dining-hall.webp"
-                alt="Contemporary indoor dining hall at The Mango Leaf pure vegetarian restaurant at The Purple Mango Resort"
+                src="/images/dining/modern-dining-lounge.webp"
+                alt="Modern pure vegetarian dining lounge with tan leather seating and wood tables at The Purple Mango Resort"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover object-center"

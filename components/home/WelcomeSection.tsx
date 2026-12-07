@@ -66,10 +66,10 @@ export default function WelcomeSection() {
 
           {/* ── Right: Image ── */}
           <div className="relative order-1 lg:order-2">
-            <div className="relative rounded-[2rem] overflow-hidden shadow-card-hover z-10 aspect-[4/5] lg:aspect-[4/5]">
+            <div className="relative rounded-[2rem] overflow-hidden shadow-card-hover z-10 aspect-[4/3]">
               <Image
-                src="/images/welcome/resort-garden-walkway.webp"
-                alt="Lush landscaped garden walkway and grounds at The Purple Mango resort in Karla, Lonavala"
+                src="/images/welcome/resort-exterior-lawn.webp"
+                alt="The Purple Mango Resort exterior building and green lawn at dusk in Karla, Lonavala"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover object-center"
